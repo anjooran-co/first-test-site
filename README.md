@@ -1,8 +1,8 @@
 # my-first-repo-
 poderkkka
-nee enna cheyyum 
+nee poda onnum cheyyula 
 njn oru patt paadam
-tung tung sharu 
+tum tum sahooorrr 
 moonjii enn parayuum 
 git aaa umb 
 moonjjjiko
