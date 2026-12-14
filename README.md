@@ -1,13 +1,10 @@
 # my-first-repo-
-blah blah 
-ad 
 poderkkka
-poderk nee enna cheyyum 
-njn oru patt paadam 
-aayoo veendeyy 
+nee enna cheyyum 
+njn oru patt paadam
 tung tung sharu 
 moonjii enn parayuum 
-git allehh poli alee 
-adich keri vaa 
+git aaa umb 
+moonjjjiko
 poda monneeshhe nee 
 adich ninte thala njn pottikum 
